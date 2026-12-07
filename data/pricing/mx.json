@@ -1,7 +1,7 @@
 {
   "country": "MX",
   "currency": "MXN",
-  "updatedAt": "2026-10-13T17:42:03.393Z",
+  "updatedAt": "2026-12-07T13:09:44.971Z",
   "services": {
     "Netflix": {
       "appStore": [
@@ -108,10 +108,16 @@
     "Disney+": {
       "appStore": [
         {
-          "id": "disney-premium",
+          "id": "disney-premium-monthly",
           "name": "Disney+ Premium",
           "price": 339,
           "billingCycle": "monthly"
+        },
+        {
+          "id": "disney-premium-yearly",
+          "name": "Disney+ Premium",
+          "price": 2849,
+          "billingCycle": "yearly"
         },
         {
           "id": "disney-standard",
@@ -134,16 +140,28 @@
     "Microsoft 365": {
       "appStore": [
         {
-          "id": "microsoft-365-personal",
+          "id": "microsoft-365-personal-monthly",
           "name": "Microsoft 365 Personal",
           "price": 184,
           "billingCycle": "monthly"
         },
         {
-          "id": "microsoft-365-family",
+          "id": "microsoft-365-personal-yearly",
+          "name": "Microsoft 365 Personal",
+          "price": 1849,
+          "billingCycle": "yearly"
+        },
+        {
+          "id": "microsoft-365-family-monthly",
           "name": "Microsoft 365 Family",
           "price": 225,
           "billingCycle": "monthly"
+        },
+        {
+          "id": "microsoft-365-family-yearly",
+          "name": "Microsoft 365 Family",
+          "price": 2299,
+          "billingCycle": "yearly"
         },
         {
           "id": "microsoft-365-premium-monthly",
@@ -246,10 +264,16 @@
     "Duolingo Plus": {
       "appStore": [
         {
-          "id": "super-duolingo",
+          "id": "super-duolingo-monthly",
+          "name": "Super Duolingo",
+          "price": 149,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "super-duolingo-yearly",
           "name": "Super Duolingo",
           "price": 1439,
-          "billingCycle": "monthly"
+          "billingCycle": "yearly"
         }
       ]
     },
@@ -298,15 +322,15 @@
           "billingCycle": "yearly"
         },
         {
-          "id": "platinum-yearly",
-          "name": "Platinum Yearly",
-          "price": 2849,
-          "billingCycle": "yearly"
-        },
-        {
           "id": "basic-with-ads-yearly",
           "name": "Basic with ads Yearly",
           "price": 1429,
+          "billingCycle": "yearly"
+        },
+        {
+          "id": "platinum-yearly",
+          "name": "Platinum Yearly",
+          "price": 2849,
           "billingCycle": "yearly"
         }
       ]
@@ -326,15 +350,15 @@
           "billingCycle": "monthly"
         },
         {
-          "id": "monthly-subscription",
-          "name": "Monthly Subscription",
-          "price": 165,
-          "billingCycle": "monthly"
-        },
-        {
           "id": "pro-monthly-subscription",
           "name": "Pro Monthly Subscription",
           "price": 330,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "monthly-subscription",
+          "name": "Monthly Subscription",
+          "price": 165,
           "billingCycle": "monthly"
         },
         {
@@ -376,10 +400,16 @@
     "ChatGPT Plus": {
       "appStore": [
         {
-          "id": "chatgpt-plus",
+          "id": "chatgpt-plus-monthly",
           "name": "ChatGPT Plus",
           "price": 399,
           "billingCycle": "monthly"
+        },
+        {
+          "id": "chatgpt-plus-yearly",
+          "name": "ChatGPT Plus",
+          "price": 3999,
+          "billingCycle": "yearly"
         },
         {
           "id": "chatgpt-go",
@@ -550,22 +580,34 @@
     "MUBI": {
       "appStore": [
         {
-          "id": "mubi-monthly",
-          "name": "MUBI Monthly",
+          "id": "mubi-classic-monthly",
+          "name": "MUBI Classic Monthly",
           "price": 219,
           "billingCycle": "monthly"
+        },
+        {
+          "id": "mubi-classic",
+          "name": "MUBI Classic",
+          "price": 219,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "mubi-monthly",
+          "name": "MUBI Monthly",
+          "price": 149,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "mubi-classic-yearly",
+          "name": "MUBI Classic Yearly",
+          "price": 1800,
+          "billingCycle": "yearly"
         },
         {
           "id": "mubi",
           "name": "MUBI",
-          "price": 219,
+          "price": 89,
           "billingCycle": "monthly"
-        },
-        {
-          "id": "mubi-yearly",
-          "name": "MUBI Yearly",
-          "price": 1800,
-          "billingCycle": "yearly"
         },
         {
           "id": "mubi-go-monthly",
@@ -578,10 +620,16 @@
     "Tabii": {
       "appStore": [
         {
-          "id": "premium",
+          "id": "premium-monthly",
           "name": "Premium",
           "price": 89,
           "billingCycle": "monthly"
+        },
+        {
+          "id": "premium-yearly",
+          "name": "Premium",
+          "price": 899,
+          "billingCycle": "yearly"
         },
         {
           "id": "reklam-i-c-erir-ayl-k",
