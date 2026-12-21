@@ -1,7 +1,7 @@
 {
   "country": "BR",
   "currency": "BRL",
-  "updatedAt": "2026-10-13T17:42:03.394Z",
+  "updatedAt": "2026-12-21T10:32:03.939Z",
   "services": {
     "Netflix": {
       "appStore": [
@@ -74,27 +74,39 @@
     "YouTube Premium": {
       "appStore": [
         {
-          "id": "youtube-premium",
-          "name": "YouTube Premium",
+          "id": "looke",
+          "name": "Looke",
+          "price": 19.9,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "yeshiva-ivra-kadisha",
+          "name": "YESHIVA IVRA KADISHA",
+          "price": 149.9,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "apoyo-a-ivra-kadisha",
+          "name": "APOYO A IVRA KADISHA",
+          "price": 22.9,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "king-gorilla",
+          "name": "King Gorilla!!!",
+          "price": 119.9,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "professional-monkey",
+          "name": "Professional Monkey!",
           "price": 34.9,
           "billingCycle": "monthly"
         },
         {
-          "id": "youtube-premium-family",
-          "name": "Youtube Premium Family",
-          "price": 69.9,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "premium-lite",
-          "name": "Premium Lite",
-          "price": 21.9,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "caze-migo",
-          "name": "Cazémigo",
-          "price": 2.9,
+          "id": "amateur-monkey",
+          "name": "Amateur Monkey!",
+          "price": 7.5,
           "billingCycle": "monthly"
         }
       ]
@@ -102,10 +114,16 @@
     "Disney+": {
       "appStore": [
         {
-          "id": "disney-premium",
+          "id": "disney-premium-monthly",
           "name": "Disney+ Premium",
           "price": 69.9,
           "billingCycle": "monthly"
+        },
+        {
+          "id": "disney-premium-yearly",
+          "name": "Disney+ Premium",
+          "price": 589,
+          "billingCycle": "yearly"
         },
         {
           "id": "disney-standard",
@@ -128,10 +146,16 @@
     "Microsoft 365": {
       "appStore": [
         {
-          "id": "microsoft-365-personal",
+          "id": "microsoft-365-personal-monthly",
           "name": "Microsoft 365 Personal",
           "price": 50.9,
           "billingCycle": "monthly"
+        },
+        {
+          "id": "microsoft-365-personal-yearly",
+          "name": "Microsoft 365 Personal",
+          "price": 509,
+          "billingCycle": "yearly"
         },
         {
           "id": "microsoft-365-family",
@@ -140,15 +164,15 @@
           "billingCycle": "monthly"
         },
         {
-          "id": "microsoft-365-premium-monthly",
-          "name": "Microsoft 365 Premium Monthly",
-          "price": 109.9,
-          "billingCycle": "monthly"
-        },
-        {
           "id": "microsoft-365-basic",
           "name": "Microsoft 365 Basic",
           "price": 9.9,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "microsoft-365-premium-monthly",
+          "name": "Microsoft 365 Premium Monthly",
+          "price": 109.9,
           "billingCycle": "monthly"
         },
         {
@@ -230,10 +254,10 @@
           "billingCycle": "yearly"
         },
         {
-          "id": "canva-business-yearly",
-          "name": "Canva Business - Yearly",
-          "price": 489.9,
-          "billingCycle": "yearly"
+          "id": "canva-teams-monthly",
+          "name": "Canva Teams - Monthly",
+          "price": 80.9,
+          "billingCycle": "monthly"
         }
       ]
     },
@@ -242,66 +266,8 @@
         {
           "id": "super-duolingo",
           "name": "Super Duolingo",
-          "price": 179.9,
+          "price": 224.9,
           "billingCycle": "monthly"
-        }
-      ]
-    },
-    "HBO Max": {
-      "appStore": [
-        {
-          "id": "basic-with-ads-monthly",
-          "name": "Basic with ads Monthly",
-          "price": 29.9,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "legacy-standard-monthly",
-          "name": "Legacy Standard Monthly",
-          "price": 44.9,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "standard-monthly",
-          "name": "Standard Monthly",
-          "price": 44.9,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "platinum-monthly",
-          "name": "Platinum Monthly",
-          "price": 55.9,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "legacy-standard-3-month",
-          "name": "Legacy Standard 3 Month",
-          "price": 114.9,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "legacy-standard-yearly",
-          "name": "Legacy Standard Yearly",
-          "price": 419.9,
-          "billingCycle": "yearly"
-        },
-        {
-          "id": "basic-with-ads-yearly",
-          "name": "Basic with ads Yearly",
-          "price": 274.9,
-          "billingCycle": "yearly"
-        },
-        {
-          "id": "standard-yearly",
-          "name": "Standard Yearly",
-          "price": 419.9,
-          "billingCycle": "yearly"
-        },
-        {
-          "id": "platinum-yearly",
-          "name": "Platinum Yearly",
-          "price": 539.9,
-          "billingCycle": "yearly"
         }
       ]
     },
@@ -364,10 +330,16 @@
     "ChatGPT Plus": {
       "appStore": [
         {
-          "id": "chatgpt-plus",
+          "id": "chatgpt-plus-monthly",
           "name": "ChatGPT Plus",
           "price": 99.9,
           "billingCycle": "monthly"
+        },
+        {
+          "id": "chatgpt-plus-yearly",
+          "name": "ChatGPT Plus",
+          "price": 999.9,
+          "billingCycle": "yearly"
         },
         {
           "id": "chatgpt-go",
@@ -439,58 +411,6 @@
         }
       ]
     },
-    "X (Twitter)": {
-      "appStore": [
-        {
-          "id": "x-premium-monthly",
-          "name": "X Premium (Monthly)",
-          "price": 32,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "x-premium-basic-monthly",
-          "name": "X Premium Basic (Monthly)",
-          "price": 12,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "x-premium-plus-monthly",
-          "name": "X Premium Plus (Monthly)",
-          "price": 199,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "promote-post",
-          "name": "Promote Post",
-          "price": 59.9,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "x-premium-annual",
-          "name": "X Premium (Annual)",
-          "price": 309,
-          "billingCycle": "yearly"
-        },
-        {
-          "id": "x-premium-basic-annual",
-          "name": "X Premium Basic (Annual)",
-          "price": 119,
-          "billingCycle": "yearly"
-        },
-        {
-          "id": "promote-post-for-25",
-          "name": "Promote Post for $25",
-          "price": 149.9,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "boosted-tweet-package",
-          "name": "Boosted Tweet package",
-          "price": 299.9,
-          "billingCycle": "monthly"
-        }
-      ]
-    },
     "Zoom": {
       "appStore": [
         {
@@ -506,16 +426,16 @@
           "billingCycle": "yearly"
         },
         {
-          "id": "my-notes-annual",
-          "name": "My Notes (Annual)",
-          "price": 459,
-          "billingCycle": "yearly"
-        },
-        {
           "id": "my-notes-monthly",
           "name": "My Notes (Monthly)",
           "price": 45.9,
           "billingCycle": "monthly"
+        },
+        {
+          "id": "my-notes-annual",
+          "name": "My Notes (Annual)",
+          "price": 459,
+          "billingCycle": "yearly"
         }
       ]
     },
@@ -532,27 +452,39 @@
     "MUBI": {
       "appStore": [
         {
+          "id": "mubi-classic-monthly",
+          "name": "MUBI Classic Monthly",
+          "price": 34.9,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "mubi-classic",
+          "name": "MUBI Classic",
+          "price": 34.9,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "mubi-classic-yearly",
+          "name": "MUBI Classic Yearly",
+          "price": 299.9,
+          "billingCycle": "yearly"
+        },
+        {
           "id": "mubi-monthly",
           "name": "MUBI Monthly",
           "price": 34.9,
           "billingCycle": "monthly"
         },
         {
-          "id": "mubi",
-          "name": "MUBI",
+          "id": "mubi-go-monthly",
+          "name": "MUBI GO Monthly",
           "price": 34.9,
           "billingCycle": "monthly"
         },
         {
-          "id": "mubi-yearly",
-          "name": "MUBI Yearly",
-          "price": 299.9,
-          "billingCycle": "yearly"
-        },
-        {
-          "id": "mubi-go-monthly",
-          "name": "MUBI GO Monthly",
-          "price": 34.9,
+          "id": "mubi",
+          "name": "MUBI",
+          "price": 22.9,
           "billingCycle": "monthly"
         }
       ]
