@@ -2,60 +2,90 @@
   "country": "DE",
   "currency": "EUR",
   "source": "appstore",
-  "updatedAt": "2026-10-13T13:28:33.057Z",
+  "updatedAt": "2026-12-21T10:18:08.269Z",
   "services": {
     "Netflix": [
       {
         "id": "netflix-standard",
         "name": "Netflix Standard",
-        "price": 13.99,
+        "price": 15.99,
         "billingCycle": "monthly"
       },
       {
         "id": "netflix-premium",
         "name": "Netflix Premium",
-        "price": 19.99,
+        "price": 21.99,
         "billingCycle": "monthly"
       },
       {
         "id": "netflix-2-screens-unlimited-streaming",
         "name": "Netflix 2 Screens - Unlimited Streaming",
-        "price": 13.99,
+        "price": 15.99,
         "billingCycle": "monthly"
       },
       {
         "id": "netflix-4-screens-unlimited-streaming",
         "name": "Netflix 4 Screens - Unlimited Streaming",
-        "price": 19.99,
+        "price": 21.99,
         "billingCycle": "monthly"
       }
     ],
     "YouTube Premium": [
       {
-        "id": "youtube-premium",
-        "name": "YouTube Premium",
-        "price": 19.99,
+        "id": "yeshiva-ivra-kadisha",
+        "name": "YESHIVA IVRA KADISHA",
+        "price": 29.99,
         "billingCycle": "monthly"
       },
       {
-        "id": "premium-lite",
-        "name": "Premium Lite",
+        "id": "apoyo-a-ivra-kadisha",
+        "name": "APOYO A IVRA KADISHA",
+        "price": 7.99,
+        "billingCycle": "monthly"
+      },
+      {
+        "id": "myspass-club",
+        "name": "myspass club",
+        "price": 3.99,
+        "billingCycle": "monthly"
+      },
+      {
+        "id": "hbo-max-germany",
+        "name": "HBO MAX Germany",
+        "price": 12.99,
+        "billingCycle": "monthly"
+      },
+      {
+        "id": "king-gorilla",
+        "name": "King Gorilla!!!",
+        "price": 24.99,
+        "billingCycle": "monthly"
+      },
+      {
+        "id": "professional-monkey",
+        "name": "Professional Monkey!",
         "price": 10.99,
         "billingCycle": "monthly"
       },
       {
-        "id": "youtube-premium-family",
-        "name": "Youtube Premium Family",
-        "price": 36.99,
+        "id": "amateur-monkey",
+        "name": "Amateur Monkey!",
+        "price": 3.99,
         "billingCycle": "monthly"
       }
     ],
     "Disney+": [
       {
-        "id": "disney-premium",
+        "id": "disney-premium-monthly",
         "name": "Disney+ Premium",
         "price": 15.99,
         "billingCycle": "monthly"
+      },
+      {
+        "id": "disney-premium-yearly",
+        "name": "Disney+ Premium",
+        "price": 159.99,
+        "billingCycle": "yearly"
       },
       {
         "id": "disney-standard",
@@ -80,10 +110,16 @@
     ],
     "Microsoft 365": [
       {
-        "id": "microsoft-365-personal",
+        "id": "microsoft-365-personal-monthly",
         "name": "Microsoft 365 Personal",
         "price": 10,
         "billingCycle": "monthly"
+      },
+      {
+        "id": "microsoft-365-personal-yearly",
+        "name": "Microsoft 365 Personal",
+        "price": 99,
+        "billingCycle": "yearly"
       },
       {
         "id": "microsoft-365-family",
@@ -102,6 +138,12 @@
         "name": "Microsoft 365 Basic",
         "price": 1.99,
         "billingCycle": "monthly"
+      },
+      {
+        "id": "microsoft-365-premium-annual",
+        "name": "Microsoft 365 Premium Annual",
+        "price": 219,
+        "billingCycle": "yearly"
       }
     ],
     "Canva": [
@@ -164,7 +206,7 @@
         "billingCycle": "monthly"
       },
       {
-        "id": "premium-amp-sports",
+        "id": "premium-sports",
         "name": "Premium & Sports",
         "price": 19.99,
         "billingCycle": "monthly"
@@ -172,9 +214,9 @@
     ],
     "CapCut": [
       {
-        "id": "standard-monthly-subscription",
-        "name": "Standard Monthly Subscription",
-        "price": 11.99,
+        "id": "pro-monthly-subscription",
+        "name": "Pro Monthly Subscription",
+        "price": 23.99,
         "billingCycle": "monthly"
       },
       {
@@ -184,9 +226,9 @@
         "billingCycle": "monthly"
       },
       {
-        "id": "pro-monthly-subscription",
-        "name": "Pro Monthly Subscription",
-        "price": 23.99,
+        "id": "standard-monthly-subscription",
+        "name": "Standard Monthly Subscription",
+        "price": 11.99,
         "billingCycle": "monthly"
       },
       {
@@ -210,24 +252,30 @@
         "billingCycle": "monthly"
       },
       {
-        "id": "google-ai-plus-2-tb",
-        "name": "Google AI Plus (2 TB)",
-        "price": 9.99,
-        "billingCycle": "monthly"
-      },
-      {
         "id": "google-ai-ultra-30-tb",
         "name": "Google AI Ultra (30 TB)",
         "price": 219.99,
+        "billingCycle": "monthly"
+      },
+      {
+        "id": "google-ai-plus-2-tb",
+        "name": "Google AI Plus (2 TB)",
+        "price": 9.99,
         "billingCycle": "monthly"
       }
     ],
     "ChatGPT Plus": [
       {
-        "id": "chatgpt-plus",
+        "id": "chatgpt-plus-monthly",
         "name": "ChatGPT Plus",
         "price": 22.99,
         "billingCycle": "monthly"
+      },
+      {
+        "id": "chatgpt-plus-yearly",
+        "name": "ChatGPT Plus",
+        "price": 229,
+        "billingCycle": "yearly"
       },
       {
         "id": "chatgpt-go",
@@ -245,12 +293,6 @@
         "id": "chatgpt-pro-200",
         "name": "ChatGPT Pro 200",
         "price": 229,
-        "billingCycle": "monthly"
-      },
-      {
-        "id": "chatgpt-pro-500",
-        "name": "ChatGPT Pro 500",
-        "price": 509.99,
         "billingCycle": "monthly"
       }
     ],
@@ -306,68 +348,6 @@
         "billingCycle": "monthly"
       }
     ],
-    "X (Twitter)": [
-      {
-        "id": "ticketed-space-1-99",
-        "name": "Ticketed Space ($1.99)",
-        "price": 1.99,
-        "billingCycle": "monthly"
-      },
-      {
-        "id": "ticketed-space-99",
-        "name": "Ticketed Space ($.99)",
-        "price": 0.99,
-        "billingCycle": "monthly"
-      },
-      {
-        "id": "ticketed-space-2-99",
-        "name": "Ticketed Space ($2.99)",
-        "price": 2.99,
-        "billingCycle": "monthly"
-      },
-      {
-        "id": "ticketed-space-3-99",
-        "name": "Ticketed Space ($3.99)",
-        "price": 3.99,
-        "billingCycle": "monthly"
-      },
-      {
-        "id": "ticketed-space-10-99",
-        "name": "Ticketed Space ($10.99)",
-        "price": 11.99,
-        "billingCycle": "monthly"
-      },
-      {
-        "id": "ticketed-space-4-99",
-        "name": "Ticketed Space ($4.99)",
-        "price": 5.99,
-        "billingCycle": "monthly"
-      },
-      {
-        "id": "ticketed-space-9-99",
-        "name": "Ticketed Space ($9.99)",
-        "price": 9.99,
-        "billingCycle": "monthly"
-      },
-      {
-        "id": "ticketed-space-5-99",
-        "name": "Ticketed Space ($5.99)",
-        "price": 6.99,
-        "billingCycle": "monthly"
-      },
-      {
-        "id": "ticketed-space-12-99",
-        "name": "Ticketed Space ($12.99)",
-        "price": 14.99,
-        "billingCycle": "monthly"
-      },
-      {
-        "id": "ticketed-space-6-99",
-        "name": "Ticketed Space ($6.99)",
-        "price": 7.99,
-        "billingCycle": "monthly"
-      }
-    ],
     "Zoom": [
       {
         "id": "zoom-workplace-pro-monthly",
@@ -404,22 +384,34 @@
     ],
     "MUBI": [
       {
-        "id": "mubi-monthly",
-        "name": "MUBI Monthly",
+        "id": "mubi-classic-monthly",
+        "name": "MUBI Classic Monthly",
+        "price": 15.99,
+        "billingCycle": "monthly"
+      },
+      {
+        "id": "mubi-classic",
+        "name": "MUBI Classic",
         "price": 15.99,
         "billingCycle": "monthly"
       },
       {
         "id": "mubi",
         "name": "MUBI",
-        "price": 15.99,
+        "price": 4.99,
         "billingCycle": "monthly"
       },
       {
-        "id": "mubi-yearly",
-        "name": "MUBI Yearly",
+        "id": "mubi-classic-yearly",
+        "name": "MUBI Classic Yearly",
         "price": 119.99,
         "billingCycle": "yearly"
+      },
+      {
+        "id": "mubi-monthly",
+        "name": "MUBI Monthly",
+        "price": 13.99,
+        "billingCycle": "monthly"
       },
       {
         "id": "mubi-go-monthly",
@@ -430,10 +422,16 @@
     ],
     "Tabii": [
       {
-        "id": "premium",
+        "id": "premium-monthly",
         "name": "Premium",
         "price": 6.99,
         "billingCycle": "monthly"
+      },
+      {
+        "id": "premium-yearly",
+        "name": "Premium",
+        "price": 69.99,
+        "billingCycle": "yearly"
       },
       {
         "id": "reklam-i-c-erir-ayl-k",
