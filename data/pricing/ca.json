@@ -1,20 +1,14 @@
 {
   "country": "CA",
   "currency": "CAD",
-  "updatedAt": "2026-10-13T17:42:03.392Z",
+  "updatedAt": "2026-12-28T11:17:33.995Z",
   "services": {
     "Netflix": {
       "appStore": [
         {
-          "id": "netflix",
-          "name": "Netflix",
-          "price": 18.99,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "netflix-2-screens-unlimited-streaming",
-          "name": "Netflix 2 Screens - Unlimited Streaming",
-          "price": 18.99,
+          "id": "netflix-premium",
+          "name": "Netflix Premium",
+          "price": 23.99,
           "billingCycle": "monthly"
         },
         {
@@ -24,15 +18,27 @@
           "billingCycle": "monthly"
         },
         {
-          "id": "netflix-premium",
-          "name": "Netflix Premium",
+          "id": "netflix-4-screens-unlimited-streaming",
+          "name": "Netflix 4 Screens - Unlimited Streaming",
           "price": 23.99,
           "billingCycle": "monthly"
         },
         {
-          "id": "netflix-4-screens-unlimited-streaming",
-          "name": "Netflix 4 Screens - Unlimited Streaming",
-          "price": 23.99,
+          "id": "netflix-2-screens-unlimited-streaming",
+          "name": "Netflix 2 Screens - Unlimited Streaming",
+          "price": 18.99,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "netflix-2s-streaming",
+          "name": "Netflix 2S Streaming",
+          "price": 18.99,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "netflix-2-screens",
+          "name": "Netflix 2 Screens",
+          "price": 9.99,
           "billingCycle": "monthly"
         }
       ]
@@ -90,10 +96,16 @@
     "Disney+": {
       "appStore": [
         {
-          "id": "disney-premium",
+          "id": "disney-premium-monthly",
           "name": "Disney+ Premium",
           "price": 16.99,
           "billingCycle": "monthly"
+        },
+        {
+          "id": "disney-premium-yearly",
+          "name": "Disney+ Premium",
+          "price": 169.99,
+          "billingCycle": "yearly"
         },
         {
           "id": "disney-standard",
@@ -122,10 +134,16 @@
     "Microsoft 365": {
       "appStore": [
         {
-          "id": "microsoft-365-personal",
+          "id": "microsoft-365-personal-monthly",
           "name": "Microsoft 365 Personal",
           "price": 11.49,
           "billingCycle": "monthly"
+        },
+        {
+          "id": "microsoft-365-personal-yearly",
+          "name": "Microsoft 365 Personal",
+          "price": 114.99,
+          "billingCycle": "yearly"
         },
         {
           "id": "microsoft-365-family",
@@ -244,12 +262,6 @@
           "name": "Super Duolingo",
           "price": 119.99,
           "billingCycle": "monthly"
-        },
-        {
-          "id": "super-duolingo-family-plan",
-          "name": "Super Duolingo - Family Plan",
-          "price": 149.99,
-          "billingCycle": "monthly"
         }
       ]
     },
@@ -262,22 +274,16 @@
           "billingCycle": "monthly"
         },
         {
-          "id": "standard-monthly-subscription",
-          "name": "Standard Monthly Subscription",
-          "price": 13.49,
-          "billingCycle": "monthly"
-        },
-        {
           "id": "pro-monthly-subscription",
           "name": "Pro Monthly Subscription",
           "price": 27.99,
           "billingCycle": "monthly"
         },
         {
-          "id": "yearly-subscription",
-          "name": "Yearly Subscription",
-          "price": 99.99,
-          "billingCycle": "yearly"
+          "id": "standard-monthly-subscription",
+          "name": "Standard Monthly Subscription",
+          "price": 13.49,
+          "billingCycle": "monthly"
         }
       ]
     },
@@ -290,16 +296,16 @@
           "billingCycle": "monthly"
         },
         {
-          "id": "google-ai-plus-200gb",
+          "id": "google-ai-plus-200gb-monthly",
           "name": "Google AI Plus (200GB)",
           "price": 6.99,
           "billingCycle": "monthly"
         },
         {
-          "id": "100-gb",
-          "name": "100 GB",
-          "price": 2.79,
-          "billingCycle": "monthly"
+          "id": "google-ai-plus-200gb-yearly",
+          "name": "Google AI Plus (200GB)",
+          "price": 69.99,
+          "billingCycle": "yearly"
         },
         {
           "id": "google-ai-ultra-30-tb",
@@ -308,9 +314,9 @@
           "billingCycle": "monthly"
         },
         {
-          "id": "google-ai-plus-2-tb",
-          "name": "Google AI Plus (2 TB)",
-          "price": 13.99,
+          "id": "100-gb",
+          "name": "100 GB",
+          "price": 2.79,
           "billingCycle": "monthly"
         }
       ]
@@ -318,10 +324,16 @@
     "ChatGPT Plus": {
       "appStore": [
         {
-          "id": "chatgpt-plus",
+          "id": "chatgpt-plus-monthly",
           "name": "ChatGPT Plus",
           "price": 24.99,
           "billingCycle": "monthly"
+        },
+        {
+          "id": "chatgpt-plus-yearly",
+          "name": "ChatGPT Plus",
+          "price": 249,
+          "billingCycle": "yearly"
         },
         {
           "id": "chatgpt-go",
@@ -339,12 +351,6 @@
           "id": "chatgpt-pro-200",
           "name": "ChatGPT Pro 200",
           "price": 249,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "chatgpt-pro-500",
-          "name": "ChatGPT Pro 500",
-          "price": 759.99,
           "billingCycle": "monthly"
         }
       ]
@@ -374,10 +380,10 @@
           "billingCycle": "monthly"
         },
         {
-          "id": "dropbox-plus-annual",
-          "name": "Dropbox Plus - Annual",
-          "price": 154.99,
-          "billingCycle": "yearly"
+          "id": "dropbox-simple-monthly",
+          "name": "Dropbox Simple – Monthly",
+          "price": 7.99,
+          "billingCycle": "monthly"
         },
         {
           "id": "dropbox-professional-monthly",
@@ -386,10 +392,16 @@
           "billingCycle": "monthly"
         },
         {
-          "id": "dropbox-professional-annual",
-          "name": "Dropbox Professional - Annual",
-          "price": 279.99,
+          "id": "dropbox-plus-annual",
+          "name": "Dropbox Plus - Annual",
+          "price": 154.99,
           "billingCycle": "yearly"
+        },
+        {
+          "id": "dropbox-family-monthly",
+          "name": "Dropbox Family - Monthly",
+          "price": 26.49,
+          "billingCycle": "monthly"
         }
       ]
     },
@@ -492,6 +504,24 @@
     "MUBI": {
       "appStore": [
         {
+          "id": "mubi-classic-monthly",
+          "name": "MUBI Classic Monthly",
+          "price": 16.99,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "mubi-classic",
+          "name": "MUBI Classic",
+          "price": 16.99,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "mubi-classic-yearly",
+          "name": "MUBI Classic Yearly",
+          "price": 131.99,
+          "billingCycle": "yearly"
+        },
+        {
           "id": "mubi-monthly",
           "name": "MUBI Monthly",
           "price": 16.99,
@@ -500,24 +530,24 @@
         {
           "id": "mubi",
           "name": "MUBI",
-          "price": 16.99,
+          "price": 6.99,
           "billingCycle": "monthly"
-        },
-        {
-          "id": "mubi-yearly",
-          "name": "MUBI Yearly",
-          "price": 131.99,
-          "billingCycle": "yearly"
         }
       ]
     },
     "Tabii": {
       "appStore": [
         {
-          "id": "premium",
+          "id": "premium-monthly",
           "name": "Premium",
           "price": 6.99,
           "billingCycle": "monthly"
+        },
+        {
+          "id": "premium-yearly",
+          "name": "Premium",
+          "price": 69.99,
+          "billingCycle": "yearly"
         },
         {
           "id": "reklam-i-c-erir-ayl-k",

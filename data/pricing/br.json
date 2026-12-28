@@ -1,7 +1,7 @@
 {
   "country": "BR",
   "currency": "BRL",
-  "updatedAt": "2026-10-13T17:42:03.394Z",
+  "updatedAt": "2026-12-28T11:17:33.998Z",
   "services": {
     "Netflix": {
       "appStore": [
@@ -102,10 +102,16 @@
     "Disney+": {
       "appStore": [
         {
-          "id": "disney-premium",
+          "id": "disney-premium-monthly",
           "name": "Disney+ Premium",
           "price": 69.9,
           "billingCycle": "monthly"
+        },
+        {
+          "id": "disney-premium-yearly",
+          "name": "Disney+ Premium",
+          "price": 589,
+          "billingCycle": "yearly"
         },
         {
           "id": "disney-standard",
@@ -134,21 +140,27 @@
           "billingCycle": "monthly"
         },
         {
-          "id": "microsoft-365-family",
+          "id": "microsoft-365-family-monthly",
           "name": "Microsoft 365 Family",
           "price": 60,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "microsoft-365-family-yearly",
+          "name": "Microsoft 365 Family",
+          "price": 599,
+          "billingCycle": "yearly"
+        },
+        {
+          "id": "microsoft-365-basic",
+          "name": "Microsoft 365 Basic",
+          "price": 9.9,
           "billingCycle": "monthly"
         },
         {
           "id": "microsoft-365-premium-monthly",
           "name": "Microsoft 365 Premium Monthly",
           "price": 109.9,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "microsoft-365-basic",
-          "name": "Microsoft 365 Basic",
-          "price": 9.9,
           "billingCycle": "monthly"
         },
         {
@@ -212,16 +224,28 @@
     "Canva": {
       "appStore": [
         {
-          "id": "canva-pro-monthly",
-          "name": "Canva Pro - Monthly",
-          "price": 34.9,
+          "id": "ai-top-up",
+          "name": "AI Top-up",
+          "price": 700,
           "billingCycle": "monthly"
         },
         {
-          "id": "canva-business-monthly",
-          "name": "Canva Business - Monthly",
-          "price": 49,
+          "id": "canva",
+          "name": "Canva可画团队版-按月付费",
+          "price": 49.9,
           "billingCycle": "monthly"
+        },
+        {
+          "id": "canva",
+          "name": "Canva可画高级版 - 按月付费",
+          "price": 24.9,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "canva-business-yearly",
+          "name": "Canva Business - Yearly",
+          "price": 469.9,
+          "billingCycle": "yearly"
         },
         {
           "id": "canva-pro-yearly",
@@ -230,10 +254,10 @@
           "billingCycle": "yearly"
         },
         {
-          "id": "canva-business-yearly",
-          "name": "Canva Business - Yearly",
-          "price": 489.9,
-          "billingCycle": "yearly"
+          "id": "canva-business-monthly",
+          "name": "Canva Business - Monthly",
+          "price": 49,
+          "billingCycle": "monthly"
         }
       ]
     },
@@ -252,55 +276,55 @@
         {
           "id": "basic-with-ads-monthly",
           "name": "Basic with ads Monthly",
-          "price": 29.9,
+          "price": 36.9,
           "billingCycle": "monthly"
         },
         {
           "id": "legacy-standard-monthly",
           "name": "Legacy Standard Monthly",
-          "price": 44.9,
+          "price": 51.9,
           "billingCycle": "monthly"
         },
         {
           "id": "standard-monthly",
           "name": "Standard Monthly",
-          "price": 44.9,
+          "price": 51.9,
           "billingCycle": "monthly"
         },
         {
           "id": "platinum-monthly",
           "name": "Platinum Monthly",
-          "price": 55.9,
+          "price": 66.9,
           "billingCycle": "monthly"
         },
         {
           "id": "legacy-standard-3-month",
           "name": "Legacy Standard 3 Month",
-          "price": 114.9,
+          "price": 132.9,
           "billingCycle": "monthly"
         },
         {
           "id": "legacy-standard-yearly",
           "name": "Legacy Standard Yearly",
-          "price": 419.9,
+          "price": 459.9,
           "billingCycle": "yearly"
         },
         {
           "id": "basic-with-ads-yearly",
           "name": "Basic with ads Yearly",
-          "price": 274.9,
+          "price": 334.9,
           "billingCycle": "yearly"
         },
         {
           "id": "standard-yearly",
           "name": "Standard Yearly",
-          "price": 419.9,
+          "price": 459.9,
           "billingCycle": "yearly"
         },
         {
           "id": "platinum-yearly",
           "name": "Platinum Yearly",
-          "price": 539.9,
+          "price": 599.9,
           "billingCycle": "yearly"
         }
       ]
@@ -308,28 +332,46 @@
     "CapCut": {
       "appStore": [
         {
-          "id": "monthly-subscription",
-          "name": "Monthly Subscription",
-          "price": 32.9,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "standard-monthly-subscription",
-          "name": "Standard Monthly Subscription",
-          "price": 32.9,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "pro-monthly-subscription",
-          "name": "Pro Monthly Subscription",
-          "price": 65.9,
-          "billingCycle": "monthly"
-        },
-        {
-          "id": "standard-yearly-subscription",
-          "name": "Standard Yearly Subscription",
-          "price": 234.9,
+          "id": "2-seats-yearly",
+          "name": "2 seats/Yearly",
+          "price": 2799.9,
           "billingCycle": "yearly"
+        },
+        {
+          "id": "10-seats-monthly",
+          "name": "10 seats/Monthly",
+          "price": 1579.9,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "30-seats-monthly",
+          "name": "30 seats/Monthly",
+          "price": 4699.9,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "15-seats-monthly",
+          "name": "15 seats/Monthly",
+          "price": 2399,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "10-seats-yearly",
+          "name": "10 seats/Yearly",
+          "price": 2799.9,
+          "billingCycle": "yearly"
+        },
+        {
+          "id": "30seats-monthly",
+          "name": "30seats/Monthly",
+          "price": 4699.9,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "7-seats-monthly",
+          "name": "7 seats/Monthly",
+          "price": 1109.9,
+          "billingCycle": "monthly"
         }
       ]
     },
@@ -364,10 +406,16 @@
     "ChatGPT Plus": {
       "appStore": [
         {
-          "id": "chatgpt-plus",
+          "id": "chatgpt-plus-monthly",
           "name": "ChatGPT Plus",
           "price": 99.9,
           "billingCycle": "monthly"
+        },
+        {
+          "id": "chatgpt-plus-yearly",
+          "name": "ChatGPT Plus",
+          "price": 999.9,
+          "billingCycle": "yearly"
         },
         {
           "id": "chatgpt-go",
@@ -506,16 +554,16 @@
           "billingCycle": "yearly"
         },
         {
-          "id": "my-notes-annual",
-          "name": "My Notes (Annual)",
-          "price": 459,
-          "billingCycle": "yearly"
-        },
-        {
           "id": "my-notes-monthly",
           "name": "My Notes (Monthly)",
           "price": 45.9,
           "billingCycle": "monthly"
+        },
+        {
+          "id": "my-notes-annual",
+          "name": "My Notes (Annual)",
+          "price": 459,
+          "billingCycle": "yearly"
         }
       ]
     },
@@ -532,27 +580,39 @@
     "MUBI": {
       "appStore": [
         {
+          "id": "mubi-classic-monthly",
+          "name": "MUBI Classic Monthly",
+          "price": 34.9,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "mubi-classic",
+          "name": "MUBI Classic",
+          "price": 34.9,
+          "billingCycle": "monthly"
+        },
+        {
+          "id": "mubi-classic-yearly",
+          "name": "MUBI Classic Yearly",
+          "price": 299.9,
+          "billingCycle": "yearly"
+        },
+        {
           "id": "mubi-monthly",
           "name": "MUBI Monthly",
           "price": 34.9,
           "billingCycle": "monthly"
         },
         {
-          "id": "mubi",
-          "name": "MUBI",
+          "id": "mubi-go-monthly",
+          "name": "MUBI GO Monthly",
           "price": 34.9,
           "billingCycle": "monthly"
         },
         {
-          "id": "mubi-yearly",
-          "name": "MUBI Yearly",
-          "price": 299.9,
-          "billingCycle": "yearly"
-        },
-        {
-          "id": "mubi-go-monthly",
-          "name": "MUBI GO Monthly",
-          "price": 34.9,
+          "id": "mubi",
+          "name": "MUBI",
+          "price": 22.9,
           "billingCycle": "monthly"
         }
       ]
